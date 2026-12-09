@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "status": "completed_single_seed_run",
+  "source": {
+    "repository": "https://github.com/arnavked/VRP-ScribFormer-Research",
+    "commit": "5ab6742e025e37eeabb73d5915197c35635f35bf",
+    "notebook": "scribble-supervised-cardiac-mri-segmentation-pse.ipynb",
+    "test_results_output_cell": 19,
+    "summary_output_cell": 25
+  },
+  "run": {
+    "seed": 0,
+    "epochs": 300,
+    "best_checkpoint": "EMA teacher",
+    "best_validation_dice_macro": 0.8186101949509164,
+    "best_epoch": 275,
+    "device": "Tesla T4",
+    "elapsed_minutes": 114.4,
+    "training_patient_frame_volumes": 35,
+    "training_patients_in_subset": 28,
+    "scribbled_slices": 319
+  },
+  "dataset": {
+    "name": "ACDC",
+    "patients": 100,
+    "split": {
+      "train_patients": 70,
+      "validation_patients": 15,
+      "test_patients": 15
+    },
+    "validation_patient_frame_volumes": 30,
+    "test_patient_frame_volumes": 30,
+    "image_size": "256x256"
+  },
+  "data_audit": {
+    "scribble_pixels_checked": 172259,
+    "scribble_dense_label_disagreements": 9,
+    "disagreement_fraction": 5.225E-05,
+    "action": "warn and continue with original scribbles unchanged"
+  },
+  "test_metrics": {
+    "dice": {
+      "LV": 0.88192,
+      "RV": 0.835609,
+      "MYO": 0.800125,
+      "macro_average": 0.839218
+    },
+    "hd95_voxels": {
+      "LV": 5.052519,
+      "RV": 4.925554,
+      "MYO": 1.623919,
+      "macro_average": 3.867331
+    },
+    "patient_cluster_bootstrap_95_percent_ci_macro_dice": [
+      0.81297,
+      0.861116
+    ],
+    "mean_training_pseudo_label_coverage": 0.80033
+  },
+  "calibration": {
+    "held_out_pixelwise_ECE": 0.0303,
+    "held_out_multiclass_Brier": 0.0159,
+    "note": "Pixelwise calibration is dominated by background pixels; interpret accordingly."
+  },
+  "comparisons": {
+    "hard_all_pseudo_label_baseline": {
+      "run_present": false,
+      "reason": "Notebook output explicitly skips hard_all because its test_results.json is missing."
+    },
+    "paper_reference_scores": {
+      "VRP_ScribFormer": {
+        "LV": 0.93,
+        "RV": 0.897,
+        "MYO": 0.899,
+        "macro_average": 0.907
+      },
+      "ScribFormer": {
+        "LV": 0.922,
+        "RV": 0.871,
+        "MYO": 0.871,
+        "macro_average": 0.888
+      },
+      "caveat": "Paper values are reference numbers, not matched baseline experiments; repository notes its patient split differs from the authors."
+    }
+  },
+  "additional_validation_diagnostic": {
+    "reference_count_sensitivity_validation_volumes": 6,
+    "mean_dice_by_test_reference_count": [
+      {
+        "references": 1,
+        "macro_average": 0.723122
+      },
+      {
+        "references": 2,
+        "macro_average": 0.723015
+      },
+      {
+        "references": 4,
+        "macro_average": 0.722953
+      },
+      {
+        "references": 8,
+        "macro_average": 0.722728
+      }
+    ]
+  },
+  "limitations": [
+    "Single training seed; bootstrap interval reflects test-patient sampling and not training randomness.",
+    "Hard-all baseline and one-component ablations have not been run.",
+    "HD95 is in voxel units because image spacing is unavailable.",
+    "The reference-count sensitivity result uses only six validation volumes and is not directly comparable to full-validation or held-out test scores."
+  ]
+}

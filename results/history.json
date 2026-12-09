@@ -1,0 +1,624 @@
+{
+  "schema_version": 1,
+  "status": "partial_epoch_log_extracted_from_committed_notebook_outputs",
+  "source": {
+    "repository": "https://github.com/arnavked/VRP-ScribFormer-Research",
+    "commit": "5ab6742e025e37eeabb73d5915197c35635f35bf",
+    "notebook": "scribble-supervised-cardiac-mri-segmentation-pse.ipynb",
+    "notebook_cell": 17
+  },
+  "run": {
+    "seed": 0,
+    "epochs_configured": 300,
+    "epochs_completed": 300,
+    "best_validation_dice_macro": 0.8186101949509164,
+    "best_epoch": 275,
+    "device": "Tesla T4",
+    "elapsed_minutes": 114.4,
+    "validation_interval_epochs": 5
+  },
+  "reported_epoch_summaries": [
+    {
+      "epoch": 5,
+      "total_loss": 0.809,
+      "csam_loss": 2.371,
+      "scribble_loss": 0.431,
+      "pseudo_loss": 0.282,
+      "validation_dice_macro": 0.0084,
+      "best_validation_dice_to_date": 0.0084,
+      "elapsed_minutes": 2.0
+    },
+    {
+      "epoch": 10,
+      "total_loss": 0.771,
+      "csam_loss": 0.81,
+      "scribble_loss": 0.277,
+      "pseudo_loss": 0.825,
+      "validation_dice_macro": 0.4103,
+      "best_validation_dice_to_date": 0.4103,
+      "elapsed_minutes": 3.9
+    },
+    {
+      "epoch": 15,
+      "total_loss": 0.54,
+      "csam_loss": 0.71,
+      "scribble_loss": 0.194,
+      "pseudo_loss": 0.55,
+      "validation_dice_macro": 0.6293,
+      "best_validation_dice_to_date": 0.6293,
+      "elapsed_minutes": 5.9
+    },
+    {
+      "epoch": 20,
+      "total_loss": 0.682,
+      "csam_loss": 0.96,
+      "scribble_loss": 0.167,
+      "pseudo_loss": 0.839,
+      "validation_dice_macro": 0.3216,
+      "best_validation_dice_to_date": 0.6293,
+      "elapsed_minutes": 7.8
+    },
+    {
+      "epoch": 25,
+      "total_loss": 0.536,
+      "csam_loss": 0.849,
+      "scribble_loss": 0.121,
+      "pseudo_loss": 0.661,
+      "validation_dice_macro": 0.4893,
+      "best_validation_dice_to_date": 0.6293,
+      "elapsed_minutes": 9.7
+    },
+    {
+      "epoch": 30,
+      "total_loss": 0.391,
+      "csam_loss": 0.791,
+      "scribble_loss": 0.109,
+      "pseudo_loss": 0.406,
+      "validation_dice_macro": 0.5926,
+      "best_validation_dice_to_date": 0.6293,
+      "elapsed_minutes": 11.6
+    },
+    {
+      "epoch": 35,
+      "total_loss": 0.526,
+      "csam_loss": 0.785,
+      "scribble_loss": 0.109,
+      "pseudo_loss": 0.677,
+      "validation_dice_macro": 0.5397,
+      "best_validation_dice_to_date": 0.6293,
+      "elapsed_minutes": 13.5
+    },
+    {
+      "epoch": 40,
+      "total_loss": 0.365,
+      "csam_loss": 0.644,
+      "scribble_loss": 0.079,
+      "pseudo_loss": 0.444,
+      "validation_dice_macro": 0.5277,
+      "best_validation_dice_to_date": 0.6293,
+      "elapsed_minutes": 15.4
+    },
+    {
+      "epoch": 45,
+      "total_loss": 0.469,
+      "csam_loss": 1.097,
+      "scribble_loss": 0.068,
+      "pseudo_loss": 0.581,
+      "validation_dice_macro": 0.3206,
+      "best_validation_dice_to_date": 0.6293,
+      "elapsed_minutes": 17.3
+    },
+    {
+      "epoch": 50,
+      "total_loss": 0.309,
+      "csam_loss": 0.665,
+      "scribble_loss": 0.047,
+      "pseudo_loss": 0.392,
+      "validation_dice_macro": 0.6178,
+      "best_validation_dice_to_date": 0.6293,
+      "elapsed_minutes": 19.3
+    },
+    {
+      "epoch": 55,
+      "total_loss": 0.544,
+      "csam_loss": 0.915,
+      "scribble_loss": 0.077,
+      "pseudo_loss": 0.75,
+      "validation_dice_macro": 0.5426,
+      "best_validation_dice_to_date": 0.6293,
+      "elapsed_minutes": 21.2
+    },
+    {
+      "epoch": 60,
+      "total_loss": 0.493,
+      "csam_loss": 0.861,
+      "scribble_loss": 0.062,
+      "pseudo_loss": 0.69,
+      "validation_dice_macro": 0.6601,
+      "best_validation_dice_to_date": 0.6601,
+      "elapsed_minutes": 23.1
+    },
+    {
+      "epoch": 65,
+      "total_loss": 0.317,
+      "csam_loss": 0.561,
+      "scribble_loss": 0.044,
+      "pseudo_loss": 0.434,
+      "validation_dice_macro": 0.5158,
+      "best_validation_dice_to_date": 0.6601,
+      "elapsed_minutes": 25.0
+    },
+    {
+      "epoch": 70,
+      "total_loss": 0.498,
+      "csam_loss": 1.494,
+      "scribble_loss": 0.058,
+      "pseudo_loss": 0.582,
+      "validation_dice_macro": 0.5207,
+      "best_validation_dice_to_date": 0.6601,
+      "elapsed_minutes": 26.9
+    },
+    {
+      "epoch": 75,
+      "total_loss": 0.488,
+      "csam_loss": 1.311,
+      "scribble_loss": 0.042,
+      "pseudo_loss": 0.63,
+      "validation_dice_macro": 0.3877,
+      "best_validation_dice_to_date": 0.6601,
+      "elapsed_minutes": 28.8
+    },
+    {
+      "epoch": 80,
+      "total_loss": 0.474,
+      "csam_loss": 1.119,
+      "scribble_loss": 0.048,
+      "pseudo_loss": 0.627,
+      "validation_dice_macro": 0.2706,
+      "best_validation_dice_to_date": 0.6601,
+      "elapsed_minutes": 30.7
+    },
+    {
+      "epoch": 85,
+      "total_loss": 0.527,
+      "csam_loss": 1.669,
+      "scribble_loss": 0.067,
+      "pseudo_loss": 0.587,
+      "validation_dice_macro": 0.5378,
+      "best_validation_dice_to_date": 0.6601,
+      "elapsed_minutes": 32.6
+    },
+    {
+      "epoch": 90,
+      "total_loss": 0.657,
+      "csam_loss": 1.613,
+      "scribble_loss": 0.067,
+      "pseudo_loss": 0.856,
+      "validation_dice_macro": 0.3593,
+      "best_validation_dice_to_date": 0.6601,
+      "elapsed_minutes": 34.5
+    },
+    {
+      "epoch": 95,
+      "total_loss": 0.659,
+      "csam_loss": 1.719,
+      "scribble_loss": 0.074,
+      "pseudo_loss": 0.824,
+      "validation_dice_macro": 0.326,
+      "best_validation_dice_to_date": 0.6601,
+      "elapsed_minutes": 36.4
+    },
+    {
+      "epoch": 100,
+      "total_loss": 0.497,
+      "csam_loss": 1.473,
+      "scribble_loss": 0.046,
+      "pseudo_loss": 0.608,
+      "validation_dice_macro": 0.3274,
+      "best_validation_dice_to_date": 0.6601,
+      "elapsed_minutes": 38.3
+    },
+    {
+      "epoch": 105,
+      "total_loss": 0.455,
+      "csam_loss": 1.11,
+      "scribble_loss": 0.035,
+      "pseudo_loss": 0.618,
+      "validation_dice_macro": 0.4753,
+      "best_validation_dice_to_date": 0.6601,
+      "elapsed_minutes": 40.2
+    },
+    {
+      "epoch": 110,
+      "total_loss": 0.271,
+      "csam_loss": 0.573,
+      "scribble_loss": 0.026,
+      "pseudo_loss": 0.375,
+      "validation_dice_macro": 0.575,
+      "best_validation_dice_to_date": 0.6601,
+      "elapsed_minutes": 42.1
+    },
+    {
+      "epoch": 115,
+      "total_loss": 0.459,
+      "csam_loss": 1.117,
+      "scribble_loss": 0.039,
+      "pseudo_loss": 0.617,
+      "validation_dice_macro": 0.2746,
+      "best_validation_dice_to_date": 0.6601,
+      "elapsed_minutes": 44.0
+    },
+    {
+      "epoch": 120,
+      "total_loss": 0.6,
+      "csam_loss": 1.624,
+      "scribble_loss": 0.052,
+      "pseudo_loss": 0.771,
+      "validation_dice_macro": 0.5244,
+      "best_validation_dice_to_date": 0.6601,
+      "elapsed_minutes": 45.9
+    },
+    {
+      "epoch": 125,
+      "total_loss": 0.355,
+      "csam_loss": 1.469,
+      "scribble_loss": 0.022,
+      "pseudo_loss": 0.373,
+      "validation_dice_macro": 0.3721,
+      "best_validation_dice_to_date": 0.6601,
+      "elapsed_minutes": 47.8
+    },
+    {
+      "epoch": 130,
+      "total_loss": 0.509,
+      "csam_loss": 1.612,
+      "scribble_loss": 0.032,
+      "pseudo_loss": 0.631,
+      "validation_dice_macro": 0.1801,
+      "best_validation_dice_to_date": 0.6601,
+      "elapsed_minutes": 49.7
+    },
+    {
+      "epoch": 135,
+      "total_loss": 0.444,
+      "csam_loss": 1.229,
+      "scribble_loss": 0.027,
+      "pseudo_loss": 0.589,
+      "validation_dice_macro": 0.3992,
+      "best_validation_dice_to_date": 0.6601,
+      "elapsed_minutes": 51.6
+    },
+    {
+      "epoch": 140,
+      "total_loss": 0.281,
+      "csam_loss": 0.895,
+      "scribble_loss": 0.015,
+      "pseudo_loss": 0.352,
+      "validation_dice_macro": 0.3654,
+      "best_validation_dice_to_date": 0.6601,
+      "elapsed_minutes": 53.5
+    },
+    {
+      "epoch": 145,
+      "total_loss": 0.279,
+      "csam_loss": 0.807,
+      "scribble_loss": 0.012,
+      "pseudo_loss": 0.372,
+      "validation_dice_macro": 0.5564,
+      "best_validation_dice_to_date": 0.6601,
+      "elapsed_minutes": 55.4
+    },
+    {
+      "epoch": 150,
+      "total_loss": 0.299,
+      "csam_loss": 0.679,
+      "scribble_loss": 0.019,
+      "pseudo_loss": 0.425,
+      "validation_dice_macro": 0.5509,
+      "best_validation_dice_to_date": 0.6601,
+      "elapsed_minutes": 57.3
+    },
+    {
+      "epoch": 155,
+      "total_loss": 0.466,
+      "csam_loss": 2.207,
+      "scribble_loss": 0.036,
+      "pseudo_loss": 0.418,
+      "validation_dice_macro": 0.6003,
+      "best_validation_dice_to_date": 0.6601,
+      "elapsed_minutes": 59.2
+    },
+    {
+      "epoch": 160,
+      "total_loss": 0.281,
+      "csam_loss": 0.991,
+      "scribble_loss": 0.013,
+      "pseudo_loss": 0.338,
+      "validation_dice_macro": 0.5167,
+      "best_validation_dice_to_date": 0.6601,
+      "elapsed_minutes": 61.1
+    },
+    {
+      "epoch": 165,
+      "total_loss": 0.142,
+      "csam_loss": 0.557,
+      "scribble_loss": 0.012,
+      "pseudo_loss": 0.15,
+      "validation_dice_macro": 0.6225,
+      "best_validation_dice_to_date": 0.6601,
+      "elapsed_minutes": 63.0
+    },
+    {
+      "epoch": 170,
+      "total_loss": 0.148,
+      "csam_loss": 0.509,
+      "scribble_loss": 0.01,
+      "pseudo_loss": 0.173,
+      "validation_dice_macro": 0.7234,
+      "best_validation_dice_to_date": 0.7234,
+      "elapsed_minutes": 64.9
+    },
+    {
+      "epoch": 175,
+      "total_loss": 0.179,
+      "csam_loss": 0.552,
+      "scribble_loss": 0.006,
+      "pseudo_loss": 0.234,
+      "validation_dice_macro": 0.6708,
+      "best_validation_dice_to_date": 0.7234,
+      "elapsed_minutes": 66.8
+    },
+    {
+      "epoch": 180,
+      "total_loss": 0.194,
+      "csam_loss": 0.676,
+      "scribble_loss": 0.006,
+      "pseudo_loss": 0.239,
+      "validation_dice_macro": 0.7018,
+      "best_validation_dice_to_date": 0.7234,
+      "elapsed_minutes": 68.7
+    },
+    {
+      "epoch": 185,
+      "total_loss": 0.328,
+      "csam_loss": 0.713,
+      "scribble_loss": 0.029,
+      "pseudo_loss": 0.456,
+      "validation_dice_macro": 0.6941,
+      "best_validation_dice_to_date": 0.7234,
+      "elapsed_minutes": 70.6
+    },
+    {
+      "epoch": 190,
+      "total_loss": 0.365,
+      "csam_loss": 1.469,
+      "scribble_loss": 0.015,
+      "pseudo_loss": 0.406,
+      "validation_dice_macro": 0.6107,
+      "best_validation_dice_to_date": 0.7234,
+      "elapsed_minutes": 72.5
+    },
+    {
+      "epoch": 195,
+      "total_loss": 0.415,
+      "csam_loss": 1.781,
+      "scribble_loss": 0.019,
+      "pseudo_loss": 0.435,
+      "validation_dice_macro": 0.5588,
+      "best_validation_dice_to_date": 0.7234,
+      "elapsed_minutes": 74.4
+    },
+    {
+      "epoch": 200,
+      "total_loss": 0.285,
+      "csam_loss": 1.533,
+      "scribble_loss": 0.009,
+      "pseudo_loss": 0.246,
+      "validation_dice_macro": 0.7145,
+      "best_validation_dice_to_date": 0.7234,
+      "elapsed_minutes": 76.3
+    },
+    {
+      "epoch": 205,
+      "total_loss": 0.166,
+      "csam_loss": 0.487,
+      "scribble_loss": 0.005,
+      "pseudo_loss": 0.225,
+      "validation_dice_macro": 0.7966,
+      "best_validation_dice_to_date": 0.7966,
+      "elapsed_minutes": 78.2
+    },
+    {
+      "epoch": 210,
+      "total_loss": 0.144,
+      "csam_loss": 0.453,
+      "scribble_loss": 0.004,
+      "pseudo_loss": 0.189,
+      "validation_dice_macro": 0.7933,
+      "best_validation_dice_to_date": 0.7966,
+      "elapsed_minutes": 80.1
+    },
+    {
+      "epoch": 215,
+      "total_loss": 0.134,
+      "csam_loss": 0.474,
+      "scribble_loss": 0.007,
+      "pseudo_loss": 0.16,
+      "validation_dice_macro": 0.7983,
+      "best_validation_dice_to_date": 0.7983,
+      "elapsed_minutes": 82.0
+    },
+    {
+      "epoch": 220,
+      "total_loss": 0.115,
+      "csam_loss": 0.453,
+      "scribble_loss": 0.005,
+      "pseudo_loss": 0.129,
+      "validation_dice_macro": 0.7901,
+      "best_validation_dice_to_date": 0.7983,
+      "elapsed_minutes": 83.9
+    },
+    {
+      "epoch": 225,
+      "total_loss": 0.125,
+      "csam_loss": 0.473,
+      "scribble_loss": 0.004,
+      "pseudo_loss": 0.149,
+      "validation_dice_macro": 0.8021,
+      "best_validation_dice_to_date": 0.8021,
+      "elapsed_minutes": 85.8
+    },
+    {
+      "epoch": 230,
+      "total_loss": 0.11,
+      "csam_loss": 0.463,
+      "scribble_loss": 0.003,
+      "pseudo_loss": 0.121,
+      "validation_dice_macro": 0.8101,
+      "best_validation_dice_to_date": 0.8101,
+      "elapsed_minutes": 87.7
+    },
+    {
+      "epoch": 235,
+      "total_loss": 0.113,
+      "csam_loss": 0.461,
+      "scribble_loss": 0.004,
+      "pseudo_loss": 0.127,
+      "validation_dice_macro": 0.7898,
+      "best_validation_dice_to_date": 0.8101,
+      "elapsed_minutes": 89.6
+    },
+    {
+      "epoch": 240,
+      "total_loss": 0.104,
+      "csam_loss": 0.457,
+      "scribble_loss": 0.003,
+      "pseudo_loss": 0.111,
+      "validation_dice_macro": 0.812,
+      "best_validation_dice_to_date": 0.812,
+      "elapsed_minutes": 91.5
+    },
+    {
+      "epoch": 245,
+      "total_loss": 0.106,
+      "csam_loss": 0.448,
+      "scribble_loss": 0.003,
+      "pseudo_loss": 0.116,
+      "validation_dice_macro": 0.775,
+      "best_validation_dice_to_date": 0.812,
+      "elapsed_minutes": 93.4
+    },
+    {
+      "epoch": 250,
+      "total_loss": 0.124,
+      "csam_loss": 0.468,
+      "scribble_loss": 0.003,
+      "pseudo_loss": 0.148,
+      "validation_dice_macro": 0.8061,
+      "best_validation_dice_to_date": 0.812,
+      "elapsed_minutes": 95.3
+    },
+    {
+      "epoch": 255,
+      "total_loss": 0.124,
+      "csam_loss": 0.455,
+      "scribble_loss": 0.002,
+      "pseudo_loss": 0.152,
+      "validation_dice_macro": 0.8006,
+      "best_validation_dice_to_date": 0.812,
+      "elapsed_minutes": 97.2
+    },
+    {
+      "epoch": 260,
+      "total_loss": 0.12,
+      "csam_loss": 0.443,
+      "scribble_loss": 0.002,
+      "pseudo_loss": 0.147,
+      "validation_dice_macro": 0.8086,
+      "best_validation_dice_to_date": 0.812,
+      "elapsed_minutes": 99.1
+    },
+    {
+      "epoch": 265,
+      "total_loss": 0.122,
+      "csam_loss": 0.463,
+      "scribble_loss": 0.002,
+      "pseudo_loss": 0.148,
+      "validation_dice_macro": 0.8075,
+      "best_validation_dice_to_date": 0.812,
+      "elapsed_minutes": 101.0
+    },
+    {
+      "epoch": 270,
+      "total_loss": 0.116,
+      "csam_loss": 0.454,
+      "scribble_loss": 0.002,
+      "pseudo_loss": 0.136,
+      "validation_dice_macro": 0.8114,
+      "best_validation_dice_to_date": 0.812,
+      "elapsed_minutes": 102.9
+    },
+    {
+      "epoch": 275,
+      "total_loss": 0.116,
+      "csam_loss": 0.443,
+      "scribble_loss": 0.002,
+      "pseudo_loss": 0.14,
+      "validation_dice_macro": 0.8186,
+      "best_validation_dice_to_date": 0.8186,
+      "elapsed_minutes": 104.8
+    },
+    {
+      "epoch": 280,
+      "total_loss": 0.116,
+      "csam_loss": 0.444,
+      "scribble_loss": 0.002,
+      "pseudo_loss": 0.14,
+      "validation_dice_macro": 0.8148,
+      "best_validation_dice_to_date": 0.8186,
+      "elapsed_minutes": 106.7
+    },
+    {
+      "epoch": 285,
+      "total_loss": 0.116,
+      "csam_loss": 0.458,
+      "scribble_loss": 0.002,
+      "pseudo_loss": 0.137,
+      "validation_dice_macro": 0.8154,
+      "best_validation_dice_to_date": 0.8186,
+      "elapsed_minutes": 108.6
+    },
+    {
+      "epoch": 290,
+      "total_loss": 0.115,
+      "csam_loss": 0.446,
+      "scribble_loss": 0.002,
+      "pseudo_loss": 0.137,
+      "validation_dice_macro": 0.8133,
+      "best_validation_dice_to_date": 0.8186,
+      "elapsed_minutes": 110.6
+    },
+    {
+      "epoch": 295,
+      "total_loss": 0.115,
+      "csam_loss": 0.456,
+      "scribble_loss": 0.002,
+      "pseudo_loss": 0.136,
+      "validation_dice_macro": 0.817,
+      "best_validation_dice_to_date": 0.8186,
+      "elapsed_minutes": 112.5
+    },
+    {
+      "epoch": 300,
+      "total_loss": 0.114,
+      "csam_loss": 0.449,
+      "scribble_loss": 0.002,
+      "pseudo_loss": 0.136,
+      "validation_dice_macro": 0.8128,
+      "best_validation_dice_to_date": 0.8186,
+      "elapsed_minutes": 114.4
+    }
+  ],
+  "raw_history_json_committed_in_repository": false,
+  "note": "These 60 records are exact console summaries at every fifth epoch captured in the notebook output. They are not the full history.json array; full per-epoch and class-wise history must be exported from the Kaggle run directory."
+}
