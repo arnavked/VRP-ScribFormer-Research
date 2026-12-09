@@ -1,0 +1,11 @@
+# Kaggle GPU notebooks already provide CUDA-matched PyTorch packages.
+# Keep these entries for environments where they are not preinstalled.
+torch
+torchvision
+
+numpy
+h5py
+scipy
+tqdm
+matplotlib
+pandas
